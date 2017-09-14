@@ -13,4 +13,7 @@ Toontown Sludge is a content pack for Toontown Private Servers.
 This content pack _DOES NOT WORK_ with **Operation: Dessert Storm** because of their phase system organization.
 
 ### Website:
-[Toontown Sludge Website](http://toontownsludge.me)
+[Toontown Sludge Website](https://toontownsludge.me)
+
+### Discord:
+[Toontown Sludge Discord Server](https://discord.gg/53twNrs)
