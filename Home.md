@@ -1,6 +1,6 @@
-# Toontown Sludge Wiki
+# Toontown Oasis Wiki
 
-Toontown Sludge is a content pack for Toontown Private Servers. 
+Toontown Oasis is a content pack for Toontown Private Servers. 
 
 ***
 
@@ -13,7 +13,7 @@ Toontown Sludge is a content pack for Toontown Private Servers.
 This content pack _DOES NOT WORK_ with **Operation: Dessert Storm** because of their phase system organization.
 
 ### Website:
-[Toontown Sludge Website](https://toontownsludge.me)
+[Toontown Oasis Website](https://toontownoasis.ga)
 
 ### Discord:
-[Toontown Sludge Discord Server](https://discord.gg/53twNrs)
+[Toontown Oasis Discord Server](https://discord.gg/53twNrs)
